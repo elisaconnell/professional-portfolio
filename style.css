@@ -1,0 +1,77 @@
+/* Main page styles */
+
+body { 
+  background-color: #f5f2eb;
+  color: #333333;
+  font-family: Arial, sans-serif; 
+  font-size: 16px;
+  margin: 0;
+}
+
+/* Website heading */
+
+header {
+  background-color: #526b57
+  color: white;
+  text-align: center;
+  padding: 25px;
+
+}
+header h1 {
+font-size: 32px
+}
+
+/* Navigation links */
+
+nav {
+    margin: 20px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-size: 16px;
+    margin: 15px;
+}
+
+/* Main content */
+
+main {
+    margin: 40px;
+    padding: 20px;
+}
+
+section {
+    background-color: white;
+    padding: 25px;
+    margin-bottom: 25px;
+    border: 1px solid #dddddd;
+}
+
+h2 {
+    color: #526b57;
+    font-size: 26px;
+}
+
+h3 {
+    color: #526b57;
+}
+
+/* Links */
+
+a {
+    color: #526b57;
+}
+
+/* Footer */
+
+footer {
+    background-color: #526b57;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+footer a {
+    color: white;
+}
